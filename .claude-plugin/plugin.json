@@ -1,0 +1,13 @@
+{
+  "name": "gyoza-recipes",
+  "version": "1.0.0",
+  "description": "Create gyoza recipes (llms.txt) for any website. Recipes describe a site's structure, routes, UI elements, and API endpoints so the gyoza browser AI copilot can navigate and interact with it reliably.",
+  "author": {
+    "name": "gyoza works",
+    "url": "https://gyoz.ai"
+  },
+  "homepage": "https://gyoz.ai/docs/recipes",
+  "repository": "https://github.com/gyoz-ai/gyoza-recipes",
+  "license": "MIT",
+  "keywords": ["gyoza", "recipes", "llms-txt", "browser-copilot", "web-automation"]
+}
